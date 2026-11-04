@@ -1,4 +1,8 @@
-# distspec (development version)
+# distspec 0.3.1
+
+## Deprecations
+
+- `dist_cdf()` and `dist_quantile()` are deprecated. They ignore any `max`/`cdf_max` bound set with `bound_dist()` and return the unbounded base-R function, the wrong one for a truncated distribution. `cdf()` and `quantile()` respect the bound and replace them.
 
 # distspec 0.3.0
 
